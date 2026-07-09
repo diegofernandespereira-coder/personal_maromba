@@ -1,0 +1,6 @@
+{
+  "name": "Plataforma de Personal Trainer",
+  "description": "Uma plataforma completa para personal trainers apresentarem sua experiência, exibirem fotos antes/depois, agendarem horários, simularem pagamentos recorrentes, disponibilizarem planos de treino, chat de suporte integrado e gerarem relatórios de progresso automático com notificações.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
